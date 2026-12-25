@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140" width="180" height="140" fill="none" stroke="#ffd587" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <marker id="tip" viewBox="0 0 8 5" refX="8" refY="2.5" markerWidth="7" markerHeight="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 2.5 0 5 1.3 2.5Z" fill="#ffd587" stroke="none"/>
+    </marker>
+  </defs>
+  <g stroke-width=".83" opacity=".73">
+    <path d="M90 3V137M8 70H172" stroke-dasharray="9 3 1 3"/>
+    <path d="M56 32V10M124 32V10M52 104H19M52 36H19"/>
+    <path d="M56 14H124" marker-start="url(#tip)" marker-end="url(#tip)"/>
+    <path d="M22 36V104" marker-start="url(#tip)" marker-end="url(#tip)"/>
+    <path d="M119 41 145 15H170" marker-start="url(#tip)"/>
+    <path d="M120 100 145 125H170" marker-start="url(#tip)"/>
+    <path d="M46 25H135V115H46ZM52 32 19 8M52 108 19 132" stroke-dasharray="5 4"/>
+  </g>
+  <g id="pads" stroke-width="1.23">
+    <path d="M60 36v-9h4v9M68 36v-9h4v9M76 36v-9h4v9M84 36v-9h4v9M92 36v-9h4v9M100 36v-9h4v9M108 36v-9h4v9M116 36v-9h4v9"/>
+  </g>
+  <use href="#pads" transform="rotate(90 90 70)"/>
+  <use href="#pads" transform="rotate(180 90 70)"/>
+  <use href="#pads" transform="rotate(270 90 70)"/>
+  <g id="wires" stroke-width="1.05">
+    <path d="M47 42H41L29 30H16M47 50H38L27 39M47 58H31L24 51H13M47 66H17M47 74H35L24 85H16M47 82H37M47 90H34L26 98H13M47 98 33 112H20"/>
+    <circle cx="13" cy="30" r="2.6"/><circle cx="25" cy="37" r="2.6"/><circle cx="10" cy="51" r="2.6"/><circle cx="14" cy="66" r="2.6"/><circle cx="13" cy="85" r="2.6"/><circle cx="34" cy="82" r="2.6"/><circle cx="10" cy="98" r="2.6"/><circle cx="17" cy="112" r="2.6"/>
+  </g>
+  <use href="#wires" transform="rotate(180 90 70)"/>
+  <path d="M56 45 65 36H121L124 39V101L121 104H59L56 101Z"/>
+  <circle cx="65" cy="46" r="2"/>
+  <rect x="70" y="50" width="40" height="40" rx="2"/>
+  <g stroke-width=".95">
+    <path d="M74 54H93V66H74ZM97 54H106V66H97ZM74 70H84V86H74ZM88 70H106V86H88ZM91 74H103M91 78H103M91 82H103M77 57V63M81 57V63M85 57V63M89 57V63"/>
+    <path d="M76 50V43M83 50V43M90 50V43M97 50V43M104 50V43M76 90V97M83 90V97M90 90V97M97 90V97M104 90V97M70 56H63M70 63H63M70 70H63M70 77H63M70 84H63M110 56H117M110 63H117M110 70H117M110 77H117M110 84H117"/>
+  </g>
+</svg>

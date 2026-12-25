@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140" width="180" height="140" fill="none" stroke="#ffd587" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <marker id="tip" viewBox="0 0 8 5" refX="8" refY="2.5" markerWidth="7" markerHeight="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 2.5 0 5 1.3 2.5Z" fill="#ffd587" stroke="none"/>
+    </marker>
+  </defs>
+  <g stroke-width=".83" opacity=".73">
+    <path d="M90 3V135M4 56H46M134 56H176M7 95H173M25 18 155 18" stroke-dasharray="10 3 1 3"/>
+    <path d="M27 17V6M153 17V6M24 95H9M24 18H9M156 18H171M156 95H171M13 126V137M167 126V137"/>
+    <path d="M27 10H153" marker-start="url(#tip)" marker-end="url(#tip)"/>
+    <path d="M13 18V95" marker-start="url(#tip)" marker-end="url(#tip)"/>
+    <path d="M167 18V95" marker-start="url(#tip)" marker-end="url(#tip)"/>
+    <path d="M13 133H167" marker-start="url(#tip)" marker-end="url(#tip)"/>
+    <circle cx="90" cy="58" r="30.5" stroke-dasharray="6 4"/>
+    <path d="M122 37 144 15H172" marker-start="url(#tip)"/>
+    <path d="M60 76 28 108H6" marker-start="url(#tip)"/>
+  </g>
+  <rect x="27" y="18" width="126" height="77" rx="5"/>
+  <rect x="33" y="25" width="114" height="63" rx="1.4"/>
+  <circle cx="90" cy="21.6" r="1.1" stroke-width=".94"/>
+  <path d="M27 92 13 118H167L153 92M13 118Q13 124 20 124H160Q167 124 167 118M76 118 78 121H102L104 118"/>
+  <path d="M39 95V91H58V95M122 95V91H141V95"/>
+  <g stroke-width="1.05">
+    <path d="M36 98H144L150 109H30ZM34 101H146M32 105H148M76 112H104L106 115H74ZM36 113H48M132 113H144"/>
+    <path d="M42 98l-5.14 11M50 98l-4.28 11M58 98l-3.42 11M66 98l-2.57 11M74 98l-1.71 11M82 98l-0.86 11M90 98l0 11M98 98l0.86 11M106 98l1.71 11M114 98l2.57 11M122 98l3.42 11M130 98l4.28 11M138 98l5.14 11"/>
+    <path d="M33 34H147M39 30H40M45 30H46M51 30H52M130 30H140"/>
+    <path d="M40 43H49M40 50H54M40 57H46M40 64H50M40 71H54M40 78H46M140 43H131M140 50H126M140 57H134M140 64H130M140 71H126M140 78H134" stroke-width=".9" opacity=".76"/>
+  </g>
+  <path d="M78 47 62 60 78 73M102 47 118 60 102 73M96 42 84 78" stroke-width="2.8"/>
+</svg>

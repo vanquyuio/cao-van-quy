@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140" width="180" height="140" fill="none" stroke="#ffd587" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <marker id="tip" viewBox="0 0 8 5" refX="8" refY="2.5" markerWidth="7" markerHeight="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 2.5 0 5 1.3 2.5Z" fill="#ffd587" stroke="none"/>
+    </marker>
+  </defs>
+  <g stroke-width=".83" opacity=".76">
+    <path d="M21.6 81v9M108.2 131v8M118.6 131v8M158.4 108v9"/>
+    <path d="M21.6 86 108.2 136" marker-start="url(#tip)" marker-end="url(#tip)"/>
+    <path d="M118.6 136 158.4 113" marker-start="url(#tip)" marker-end="url(#tip)"/>
+    <path d="M99 41.8 141 13h21" marker-start="url(#tip)"/>
+    <path d="M28 65 13 56H3" marker-start="url(#tip)"/>
+    <path d="M45 21 130 70M90 8v81M90 47l38 -22M24 71l37 -22M105 114l35 -20" stroke-dasharray="10 3 2 3"/>
+  </g>
+  <path d="M68.35 37.5 61.42 37.5 21.58 60.5 21.58 66.5 108.19 116.5 118.58 116.5 158.42 93.5 158.42 87.5 125.51 68.5M21.58 72.5 21.58 78.5 108.19 128.5 118.58 128.5 158.42 105.5 M21.58 60.5 21.58 72.5 M21.58 66.5 21.58 78.5 M108.19 116.5 108.19 128.5 M118.58 116.5 118.58 128.5 M158.42 93.5 158.42 105.5"/>
+  <g stroke-width="1.18">
+    <g transform="matrix(.866025 .5 -.866025 .5 34.57 63)">
+      <circle r="5.8"/>
+      <path d="M-8 0H8M0 -8V8" stroke-width=".7" opacity=".68"/>
+    </g>
+    <g transform="matrix(.866025 .5 -.866025 .5 51.89 53)">
+      <circle r="5.8"/>
+      <path d="M-8 0H8M0 -8V8" stroke-width=".7" opacity=".68"/>
+    </g>
+    <g transform="matrix(.866025 .5 -.866025 .5 114.25 109)">
+      <circle r="5.8"/>
+      <path d="M-8 0H8M0 -8V8" stroke-width=".7" opacity=".68"/>
+    </g>
+    <g transform="matrix(.866025 .5 -.866025 .5 131.57 99)">
+      <circle r="5.8"/>
+      <path d="M-8 0H8M0 -8V8" stroke-width=".7" opacity=".68"/>
+    </g>
+  </g>
+  <g transform="matrix(.866025 .5 0 -1 90 47)">
+    <path d="M-25 -3V0A25 25 0 0 0 25 0V-3M-18 -30H5.29"/>
+    <circle r="15"/>
+    <circle r="20.6" stroke-width=".85" stroke-dasharray="4 3" opacity=".75"/>
+    <path d="M-14.96 -1.04A15 15 0 0 1 -1.04 -14.96" transform="translate(16 16)"/>
+  </g>
+  <path d="M74.69 20.48 88.55 12.48"/>
+  <g transform="matrix(.866025 .5 0 -1 103.86 39)">
+    <path d="M-17.68 17.68A25 25 0 0 0 25 0V-30"/>
+  </g>
+  <path d="M125.51 81.5 111.65 89.5 111.65 62.5"/>
+  <g>
+    <path d="M68.35 37.5 74.41 41 53.63 80 47.56 76.5 68.35 37.5M53.63 80 74.41 68 74.41 41"/>
+    <path d="M105.59 59 111.65 62.5 90.87 101.5 84.8 98 105.59 59M90.87 101.5 111.65 89.5 111.65 62.5"/>
+  </g>
+</svg>

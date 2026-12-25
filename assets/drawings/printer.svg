@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140" width="180" height="140" fill="none" stroke="#ffd587" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <marker id="tip" viewBox="0 0 8 5" refX="8" refY="2.5" markerWidth="7" markerHeight="5" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 2.5 0 5 1.3 2.5Z" fill="#ffd587" stroke="none"/>
+    </marker>
+  </defs>
+  <g stroke-width=".83" opacity=".73">
+    <path d="M85 6V133M7 55H162M113 24H176M144 2V60M26 101H151" stroke-dasharray="10 3 1 3"/>
+    <path d="M28 25H11M28 122H11M31 125V137M139 125V137M142 80H166M142 111H166"/>
+    <path d="M15 25V122" marker-start="url(#tip)" marker-end="url(#tip)"/>
+    <path d="M31 133H139" marker-start="url(#tip)" marker-end="url(#tip)"/>
+    <path d="M162 80V111" marker-start="url(#tip)" marker-end="url(#tip)"/>
+    <path d="M74 45 43 14H27" marker-start="url(#tip)"/>
+    <path d="M113 94 148 66H170" marker-start="url(#tip)"/>
+  </g>
+  <g id="tower">
+    <path d="M35 110V64H31V47H35V25H43V47H48V64H43V110"/>
+    <path d="M39 29V47M39 64V106M31 47H48M31 64H48M35 51H44M35 60H44M51 33V47M51 64V93" stroke-width=".92"/>
+    <circle cx="39" cy="55.5" r="2.1"/>
+  </g>
+  <use href="#tower" transform="translate(170) scale(-1 1)"/>
+  <path d="M35 25H81M89 25H120M43 33H81M89 33H120M48 51H72M48 60H72M98 51H122M98 60H122"/>
+  <path d="M48 55.5H72M98 55.5H122M49 29H81M89 29H116" stroke-width=".84"/>
+  <path d="M81 44V29C81 1 126 0 139 6.7M89 44V29C89 14 113 3 135 8.4" stroke-width="1.16"/>
+  <circle cx="144" cy="24" r="18"/>
+  <circle cx="144" cy="24" r="14.5" stroke-width=".91"/>
+  <circle cx="144" cy="24" r="5"/>
+  <path d="M144 19V10M144 29V38M139 24H130M149 24H158M120 25V42H144M126 25H120"/>
+  <path d="M72 47 75 44H95L98 47V64L95 67H75L72 64ZM80 67V71H90V67M82 71 85 75 88 71"/>
+  <circle cx="85" cy="55.5" r="8"/>
+  <circle cx="85" cy="55.5" r="2.35" stroke-width="1.2"/>
+  <path d="M85 53Q80 50 85 47.5M87.5 55.5Q90 51 93 55.5M85 58Q90 61 85 63.5M82.5 55.5Q80 60 77 55.5" stroke-width="1.08"/>
+  <path d="M50 95H120V100H50ZM60 100V105H110V100M74 105V110M96 105V110"/>
+  <path d="M68 95V87H74V82H80V77H90V82H96V87H102V95M74 82H96M80 87H90M68 91H102"/>
+  <path d="M31 122V110H139V122ZM37 122V126H51V122M119 122V126H133V122"/>
+  <path d="M66 113H97V119H66ZM38 114H51M38 118H51M113 116H128" stroke-width=".96"/>
+  <circle cx="104" cy="116" r="2.5"/>
+</svg>
