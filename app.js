@@ -103,7 +103,7 @@ function renderProfile(profile) {
   shareURL = publicURL;
   document.title = name + ' | ' + role;
   Object.assign(shareData, {title:document.title, url:shareURL});
-  setText('h1',name);
+  setText('#profile-name',name);
   setText('.role strong',role);
   setText('.role span',roleEn);
   setText('.quote','“' + quote + '”');
@@ -236,28 +236,4 @@ for (const button of all('[data-copy]')) {
   });
 }
 
-// Only the editor's owner can enable a shortcut in this browser.
-// Anonymous visitors get the personal QR code instead.
 get('#share-footer').addEventListener('click', () => get('#share').click());
-const brandButton = get('#cvq-logo');
-let managementOrigin;
-brandButton.addEventListener('click', () => {
-  if (managementOrigin) window.open(managementOrigin + '/#quan-tri', '_blank', 'noopener,noreferrer');
-  else get('[data-qr="contact"]').click();
-});
-(async () => {
-  try {
-    const fromEditor = location.hash === '#ket-noi-cvq';
-    if (fromEditor) history.replaceState(null,'',location.pathname);
-    const origin = fromEditor && document.referrer ? new URL(document.referrer).origin : localStorage.getItem('cvq-management');
-    if (!origin || !crypto.subtle) return;
-    const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(origin));
-    const digest = Array.from(new Uint8Array(bytes), b=>b.toString(16).padStart(2,'0')).join('');
-    if (digest !== 'd02b6478aa5d1652a8a56ff10729e5d9dae4e844250c636cc10cfcf8732b1e8f') return;
-    managementOrigin = origin;
-    localStorage.setItem('cvq-management',origin);
-    brandButton.setAttribute('aria-label','CVQ · Quản trị trang');
-    brandButton.title = 'Mở trang quản trị riêng';
-    if (fromEditor) notify('Đã kết nối nút CVQ với trang quản trị trên trình duyệt này.');
-  } catch {}
-})();

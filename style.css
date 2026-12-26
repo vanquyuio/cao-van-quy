@@ -347,3 +347,6 @@ dialog img { width: min(100%, 278px); max-height: 50dvh; object-fit: contain; he
   .grid.quick > .tile { grid-column:auto }
   .role span { justify-content:center }
 }
+
+#profile-name { display:inline; font:inherit; letter-spacing:inherit; text-shadow:inherit; color:inherit; border-radius:5px; overflow-wrap:anywhere }
+#profile-name:focus-visible, .logo:focus-visible { outline:3px solid #ffda9a; outline-offset:5px }
