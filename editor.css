@@ -1,0 +1,195 @@
+#cvq-logo { position:relative }
+#cvq-logo.signed-in::after { content:''; position:absolute; right:-8px; top:6px; width:7px; height:7px; background:#9debba; border:2px solid #071322; border-radius:100% }
+.manager { --accent: #ffdc8e19; box-shadow: 0 28px 100px #0006 }
+[data-theme="light"] .manager { --accent: #ffba341f }
+.manager input, .manager textarea { background: var(--base); color: var(--text); font: inherit; font-size:15px; width:100%; min-width:0; border:1px solid var(--fine); border-radius:12px; padding:11px 14px }
+.manager input:focus, .manager textarea:focus { outline:2px solid var(--gold); outline-offset:1px }
+.manager label { display:block; font-size:13px; font-weight:600; margin-bottom:6px }
+.manager textarea { resize:vertical; display:block; min-height:82px }
+.manager .close { top:15px; right:15px }
+.manager-error:not(:empty) { margin:12px 0; line-height:1.45; text-align:left; font-size:13px; color:#ffb5aa }
+[data-theme="light"] .manager-error { color:#9e3026 }
+.cvq-waiting .manager, .cvq-waiting .manager button { cursor:progress }
+.cvq-waiting .manager button[type=submit] { opacity:.7 }
+#signin { width:min(445px, 100% - 26px); padding:34px 30px 30px; background:var(--surface); text-align:center }
+.signin-logo { display:grid; width:94px; height:45px; place-items:center; margin:0 auto 21px; border-radius:13px; background:#0b1a2d }
+.signin-logo img { width:72px; margin:0; aspect-ratio:auto; border-radius:0; background:none; transform:skewX(-9deg) }
+#signin h2 { margin-bottom:5px; padding:0; font-size:24px }
+#signin > p { font-size:13px }
+#signin form { margin-top:23px; text-align:left }
+#signin input { height:48px; font-size:16px }
+#signin label:not(:first-child) { margin-top:17px }
+#signin .pill { width:100%; margin-top:24px; min-height:48px }
+#editor { max-height:none; width:min(760px,100% - 32px); overflow:hidden }
+.editor-layout { height:min(720px, 90dvh); display:grid; grid-template-rows:auto 1fr auto }
+.editor-head, .editor-identity, .editor-actions, .photo-row { display:flex; align-items:center; gap:12px }
+.editor-head { justify-content:space-between; padding:17px 22px; border-bottom:1px solid var(--border) }
+.editor-head .close { position:static }
+.editor-head h2 { font-size:20px; margin:0; padding:0 }
+.editor-mark { width:36px; height:36px; color:var(--gold); background:var(--accent); display:grid; place-items:center; border-radius:12px }
+.editor-main { display:grid; grid-template-columns:166px minmax(0,1fr); min-height:0 }
+.editor-rail { display:flex; flex-direction:column; padding:18px 13px; background:var(--tint); border-right:1px solid var(--border); overflow:auto }
+#editor-groups { display:grid; gap:5px }
+.editor-rail button { color:var(--subtle); text-align:left; font-size:14px; font-weight:600; padding:12px 15px; border-radius:12px; white-space:nowrap }
+.editor-rail button:hover { background:var(--tint); color:var(--text) }
+.editor-rail button[aria-pressed=true] { background:var(--accent); color:var(--gold) }
+#logout { margin-top:auto; display:flex; align-items:center; gap:8px }
+#logout svg { width:17px }
+.editor-scroll { overflow:auto; scrollbar-width:thin; padding:22px 26px 28px; overscroll-behavior:contain }
+.field-group { display:grid; gap:15px; grid-template-columns:1fr 1fr }
+.field { min-width:0; grid-column:span 2 }
+.field:has(#edit-phone,#edit-email,#edit-role,#edit-roleEn,#edit-customTitle,#edit-customCaption,#edit-printTitle,#edit-printCaption) { grid-column:span 1 }
+.field:has(#edit-customTitle), .field:has(#edit-customCaption) { margin-top:12px }
+.photo-row img { width:66px; height:66px; border-radius:50%; object-fit:cover; margin:0; border:2px solid var(--gold) }
+.photo-row .pill { min-height:40px; font-size:13px; padding:0 16px }
+#reset-photo { color:var(--subtle); font-size:13px }
+.field-toggle { display:flex; align-items:center; justify-content:space-between; padding:4px 0 12px; border-bottom:1px solid var(--border) }
+.field-toggle label { margin:0; font-size:14px; flex:1; cursor:pointer }
+.field-toggle input { appearance:none; margin:0; display:grid; place-items:center start; width:46px; height:26px; border-radius:20px; padding:3px; cursor:pointer }
+.field-toggle input::after { content:''; display:block; width:18px; height:18px; border-radius:100%; background:var(--quiet) }
+.field-toggle input:checked { background:var(--gold) }
+.field-toggle input:checked::after { background:var(--base); transform:translateX(20px) }
+.edit-hint { font-size:13px; margin-top:8px }
+.editor-foot { padding:15px 22px; border-top:1px solid var(--border) }
+.editor-actions { justify-content:flex-end; font-size:14px }
+.editor-actions .pill { min-height:44px; font-size:14px; padding:0 20px }
+.editor-foot .manager-error:not(:empty) { margin:0 0 10px }
+#discard-draft { margin-right:auto; color:var(--subtle); padding:10px 4px }
+#draft-banner { display:flex; width:max-content; max-width:95%; align-items:center; gap:12px; position:fixed; z-index:11; bottom:max(18px,env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%); background:var(--panel); border-radius:24px; box-shadow:0 10px 30px #0005; border:1px solid var(--fine); padding:8px 10px 8px 20px; font-size:14px }
+#draft-banner .pill { min-height:40px; font-size:14px; padding:0 18px }
+#draft-banner .round { width:34px; height:34px }
+@media(max-width:680px) {
+  #editor { width:calc(100% - 14px); border-radius:20px }
+  .manager input, .manager textarea { font-size:16px }
+  .editor-layout { height:min(800px,97dvh) }
+  .editor-head { padding:12px 14px }
+  .editor-head h2 { font-size:18px }
+  .editor-main { grid-template-columns:minmax(0,1fr); grid-template-rows:auto minmax(0,1fr) }
+  .editor-scroll { padding:17px 15px 23px }
+  .editor-rail { padding:7px 9px; border-right:none; border-bottom:1px solid var(--border); display:block }
+  .editor-head { padding-right:61px }
+  .editor-head .close { position:absolute; right:10px; top:12px }
+  #editor-groups { grid-template-columns:repeat(3, minmax(0,1fr)); gap:3px }
+  .editor-rail button { text-align:center; padding:9px 2px; font-size:13px }
+  #logout { position:absolute; top:12px; right:54px; margin:0; padding:0 8px; height:38px; font-size:12px; gap:5px }
+  #logout svg { width:19px; height:19px }
+  .editor-foot { padding:11px 12px max(12px,env(safe-area-inset-bottom)) }
+  .editor-actions { font-size:13px; gap:7px }
+  .editor-actions .pill { font-size:13px; padding-inline:14px }
+  .field-group { grid-template-columns:minmax(0,1fr) }
+  .field { grid-column:span 1 }
+  .field:has(#edit-customCaption) { margin-top:0 }
+}
+@media(max-width:400px) {
+  #logout span { display:none }
+  .editor-head h2 { font-size:16px }
+  .editor-identity { gap:8px }
+}
+@media(max-width:380px) {
+  #signin { padding:26px 19px }
+  .editor-actions .pill { padding-inline:10px; font-size:12px }
+  .editor-actions { font-size:12px; gap:5px }
+  .photo-row { gap:9px }
+  .photo-row img { width:55px; height:55px }
+}
+@media(max-height:440px) {
+  .editor-head { padding:5px 10px }
+  .editor-foot { padding:7px 10px }
+  .editor-rail { padding-block:5px }
+  #editor-groups button { padding-block:5px }
+  .editor-head .close, #logout { top:5px }
+}
+
+body:has(#draft-banner:not([hidden])) footer { padding-bottom:84px }
+.manager select { background:var(--base); color:var(--text); font:inherit; font-size:15px; min-width:0; width:100%; border:1px solid var(--fine); border-radius:12px; padding:11px }
+.manager select:focus { outline:2px solid var(--gold); outline-offset:1px }
+.add-item { display:flex; align-items:center; justify-content:center; background:var(--accent); width:100%; border-radius:13px; padding:12px; color:var(--gold); font-size:15px; font-weight:600; border:1px solid #e5af574a }
+.add-item:hover { border-color:var(--gold) }
+.list-hint { font-size:13px; margin:12px 0 17px; line-height:1.55 }
+.list-empty { padding:20px; text-align:center; background:var(--tint); border-radius:14px }
+.entry-list { display:grid; gap:11px; grid-template-columns:minmax(0,1fr) }
+.edit-entry { border-radius:15px; border:1px solid var(--border); background:var(--tint); scroll-margin:12px }
+.edit-entry[open] { border-color:#d7ae6559 }
+.edit-entry summary { display:flex; align-items:center; padding:12px 15px; gap:12px; cursor:pointer; list-style:none }
+.edit-entry summary::-webkit-details-marker { display:none }
+.edit-entry summary::after { content:""; width:8px; height:8px; border:solid var(--quiet); border-width:0 1.8px 1.8px 0; transform:rotate(45deg); margin:0 2px 4px auto; flex-shrink:0 }
+.edit-entry[open] summary::after { transform:rotate(225deg); margin:5px 2px 0 auto }
+.entry-name { font-size:15px; font-weight:600; overflow-wrap:anywhere; min-width:0 }
+.entry-hidden { font-size:12px; color:var(--subtle); white-space:nowrap }
+.entry-thumb { display:flex; align-items:center; flex-shrink:0 }
+.entry-thumb .brand { width:38px; height:38px; border-radius:11px }
+.entry-thumb .service-icon { color:var(--gold); background:var(--accent) }
+.entry-thumb .service-icon svg { width:21px; height:21px }
+.entry-thumb img, .drawings img { width:46px; height:38px; margin:0; border-radius:6px; background:transparent }
+[data-theme="light"] .entry-thumb img, [data-theme="light"] .drawings img { filter:brightness(.55) saturate(2.3) }
+.entry-body { padding:4px 15px 15px; display:grid; gap:13px; grid-template-columns:minmax(0,1fr) }
+.entry-body .field-toggle { padding-bottom:14px }
+.entry-body textarea { min-height:62px; line-height:1.45 }
+.entry-controls, .remove-check { display:flex; flex-wrap:wrap; align-items:center; gap:10px }
+.entry-controls button,.remove-check button { padding:8px 14px; border-radius:10px; border:1px solid var(--fine); font-size:13px; color:var(--text) }
+.entry-controls button:not(:disabled):hover, .remove-check button:hover { background:var(--tint) }
+.entry-controls .delete-entry,.remove-check .delete-entry { margin-left:auto; color:#ffb9ac }
+[data-theme="light"] .entry-body .delete-entry { color:#a32e22 }
+.remove-check p { width:100%; font-size:13px }
+.entry-controls button:disabled { opacity:.4; cursor:default }
+.drawings { border:none; padding:0; margin:0; min-width:0; display:grid; grid-template-columns:repeat(6,1fr); gap:6px }
+.drawings legend { padding:0; margin-bottom:6px; font-size:13px; font-weight:600 }
+.drawings button { display:grid; place-items:center; padding:5px 2px; border:1px solid var(--fine); border-radius:9px; min-width:0 }
+.drawings button[aria-pressed=true] { border-color:var(--gold); background:var(--accent) }
+.drawings img { width:min(100%,49px); height:auto }
+@media(max-width:680px) {
+  .manager select { font-size:16px }
+  #editor-groups { grid-template-columns:1fr 1.25fr .9fr 1fr }
+  .editor-rail button { padding:9px 0; font-size:clamp(11px,3.2vw,13px) }
+  .edit-entry summary { padding:11px; gap:10px }
+  .entry-body { padding:4px 10px 12px }
+  .entry-controls { gap:6px }
+  .entry-controls button { padding:9px 11px }
+  .drawings { grid-template-columns:repeat(3,minmax(0,1fr)) }
+}
+@media(max-width:355px) { .editor-rail button { font-size:10.5px } }
+
+#signin { padding:28px clamp(19px,5vw,30px) 26px; scrollbar-width:thin }
+#signin .signin-logo { margin-bottom:14px }
+#signin form { margin-top:17px }
+#signin .repo-info { font-weight:600; color:var(--gold) }
+#signin .auth-intro { font-size:14px; line-height:1.6; margin-bottom:13px }
+#token-help { padding:11px 14px; border:1px solid var(--fine); border-radius:13px; background:var(--tint); font-size:13px }
+#token-help summary { font-weight:600; color:var(--gold); cursor:pointer }
+#token-help ol { padding-left:21px; margin:11px 0 0; color:var(--subtle) }
+#token-help li + li { margin-top:7px }
+#token-help a { color:var(--gold); text-decoration:underline; text-underline-offset:3px }
+#token-help strong { color:var(--text); font-weight:600 }
+#signin input::placeholder { color:var(--quiet) }
+#signin .auth-note { font-size:12px; margin-top:7px }
+#signin .remember { font-size:13px; display:flex; gap:9px; align-items:center; cursor:pointer; margin-bottom:0 }
+#signin #remember { width:17px; height:17px; margin:0; flex:none; accent-color:var(--gold) }
+#set-lock { margin-top:15px }
+#signin .pill { margin-top:20px }
+#signin #switch-auth,#signin #forget { font-size:13px; margin:14px auto 0; display:block; color:var(--subtle) }
+#signin #switch-auth { color:var(--gold); font-weight:600 }
+.draft-status { display:flex; align-items:center; gap:10px; font-size:12px; min-height:26px; margin:0 0 8px; color:var(--subtle) }
+.draft-status button { color:var(--gold); margin-left:auto; flex:none; padding:6px 0 }
+.draft-status #discard-draft { margin:0 0 0 auto; padding:6px 0 }
+#publish-confirm strong { color:var(--text); overflow-wrap:anywhere }
+#hidden-note { margin-top:9px; color:var(--gold); font-size:13px }
+#publish-confirm .modal-actions { flex-wrap:wrap }
+#reconnect { flex-basis:100% }
+.manager button:disabled { cursor:wait; opacity:.6 }
+#editor .editor-actions { display:grid; grid-template-columns:1fr 1fr 1.45fr; gap:8px }
+#editor .editor-actions .pill { padding:0 7px }
+@media(max-width:460px) {
+  #editor .editor-actions { gap:5px }
+  #editor .editor-actions .pill { font-size:clamp(11px,3.2vw,13px); padding:0 3px }
+  .draft-status { font-size:11px; gap:7px; margin:0 0 5px }
+  .editor-foot { padding-top:6px }
+  .editor-head { padding-right:54px }
+}
+@media(max-height:530px) and (orientation:landscape) {
+  #editor .editor-layout { height:90dvh }
+  #editor .editor-main { grid-template-columns:125px minmax(0,1fr); grid-template-rows:minmax(0,1fr) }
+  #editor-groups { grid-template-columns:1fr }
+  .editor-rail button { font-size:12px }
+  #editor .editor-foot { padding-block:3px 6px }
+  .draft-status { margin:0 }
+}
